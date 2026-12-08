@@ -1,0 +1,32 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu",
+  "torch_cuda_build": null,
+  "sentence_transformers_version": "6.3.0",
+  "numpy_version": "2.5.5",
+  "cpu_threads": 2,
+  "documents": 10,
+  "sections": 48,
+  "token_limit": 256,
+  "min_section_tokens": 20,
+  "max_section_tokens": 106,
+  "matrix_shape": [
+    48,
+    384
+  ],
+  "matrix_dtype": "float32",
+  "matrix_bytes": 73728,
+  "norm_range": [
+    0.9999999403953552,
+    1.0000001192092896
+  ],
+  "query_shape": [
+    384
+  ],
+  "query_norm": 1.0,
+  "load_seconds": 7.1372,
+  "corpus_encode_seconds": 0.7803,
+  "query_encode_seconds": 0.0119,
+  "total_seconds": 7.9294
+}
