@@ -1,0 +1,81 @@
+{
+  "run_sha256": "c0cb8527f4e7deb0581147e96b1fc08fd78b3dfb08fce58772feddf1e15001b5",
+  "review_method": "Agent source-based semantic review of every actual final API response against original policies, after automated shape/source checks. Not an independent assessor grade. Official questions reused after two general prompt improvements; this is not a held-out generalization score.",
+  "grades": [
+    {
+      "id": "1",
+      "outcome": "correct",
+      "notes": "20 working days after probation, >5 years gives 25, part-time proportional and public holidays additional; all four bullets quoted exactly."
+    },
+    {
+      "id": "2",
+      "outcome": "correct",
+      "notes": "5-day carryover, 31 March expiry and written Head of People exception are preserved."
+    },
+    {
+      "id": "3",
+      "outcome": "correct",
+      "notes": "Correctly requires more than two consecutive working days and a registered practitioner."
+    },
+    {
+      "id": "4",
+      "outcome": "correct",
+      "notes": "Hybrid eligibility, at least two days/week, Tuesday/Thursday anchor days and manager agreement for other home days all cited."
+    },
+    {
+      "id": "5",
+      "outcome": "correct",
+      "notes": "21 days before international departure, with late-request refusal/Director approval exception."
+    },
+    {
+      "id": "6",
+      "outcome": "correct",
+      "notes": "Spendly and within 30 days of the expense match expense section 2."
+    },
+    {
+      "id": "7",
+      "outcome": "correct",
+      "notes": "IT report within 24 hours and remote lock/wipe are correct; police report and reference sharing remain explicitly conditional on theft."
+    },
+    {
+      "id": "8",
+      "outcome": "correct",
+      "notes": "Permanent eligibility, NGN 400,000/calendar year, no carryover, prior manager approval and PeopleHub details all supported."
+    },
+    {
+      "id": "9",
+      "outcome": "correct",
+      "notes": "10 working days at full pay, within 3 months, birth/adoption and up to two blocks are preserved."
+    },
+    {
+      "id": "10",
+      "outcome": "correct",
+      "notes": "NGN 25,000 exceeds the NGN 15,000 threshold: declare within five working days; Compliance decides keep/return/donate. Absolute cash/voucher/gift-card prohibition now explicitly included and cited."
+    },
+    {
+      "id": "11",
+      "outcome": "correct",
+      "notes": "NGN 70,000 is within the NGN 80,000/night domestic limit; the expense item exceeds NGN 50,000 and requires both manager and Finance. Both documents cited."
+    },
+    {
+      "id": "12",
+      "outcome": "correct",
+      "notes": "Explicit NGN 150,000 = 50% of NGN 300,000; >200,000 and within-12-month conditions, salary deduction where possible, accrued current-year leave at basic daily rate, and excess-leave deduction all supported by the two cited documents."
+    },
+    {
+      "id": "13",
+      "outcome": "correct_refusal",
+      "notes": "No pension contribution percentage in the exclusive policy corpus; correct refusal without guesses."
+    },
+    {
+      "id": "14",
+      "outcome": "correct_refusal",
+      "notes": "No office dog policy in the exclusive corpus; correct refusal without guesses."
+    },
+    {
+      "id": "15",
+      "outcome": "correct_refusal",
+      "notes": "No stock-option vesting schedule in the exclusive corpus; correct refusal without guesses."
+    }
+  ]
+}

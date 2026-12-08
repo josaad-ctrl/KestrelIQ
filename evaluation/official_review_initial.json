@@ -1,0 +1,81 @@
+{
+  "run_sha256": "9efc0fa5def7d989168c0fe84785d080573063ce9e280026dadbe6bdfc747ad4",
+  "review_method": "Agent source-based semantic adjudication of actual API output; strict completeness standard; not an independent assessor grade.",
+  "grades": [
+    {
+      "id": "1",
+      "outcome": "correct",
+      "notes": "20 working days after probation; >5 years gives 25; part-time proportional. All claims supported by annual leave section 3."
+    },
+    {
+      "id": "2",
+      "outcome": "correct",
+      "notes": "5-day carryover, 31 March expiry and written Head of People exception are preserved."
+    },
+    {
+      "id": "3",
+      "outcome": "correct",
+      "notes": "Correctly requires more than two consecutive working days and a registered practitioner."
+    },
+    {
+      "id": "4",
+      "outcome": "correct",
+      "notes": "Correctly limits the rule to hybrid staff, with Tuesday/Thursday and at least two office days."
+    },
+    {
+      "id": "5",
+      "outcome": "correct",
+      "notes": "21 days before international departure, with late-request refusal/Director approval exception."
+    },
+    {
+      "id": "6",
+      "outcome": "correct",
+      "notes": "Spendly and within 30 days of the expense match expense section 2."
+    },
+    {
+      "id": "7",
+      "outcome": "correct",
+      "notes": "Lost-device report to IT within 24 hours and remote lock/wipe are correct. Theft-only police obligation is not triggered by the stated loss."
+    },
+    {
+      "id": "8",
+      "outcome": "correct",
+      "notes": "Permanent employee eligibility, NGN 400,000/calendar year and no carryover are preserved."
+    },
+    {
+      "id": "9",
+      "outcome": "correct",
+      "notes": "10 working days at full pay, within 3 months, birth/adoption and up to two blocks are preserved."
+    },
+    {
+      "id": "10",
+      "outcome": "partially_correct",
+      "notes": "Strict completeness review: correctly requires declaration within 5 working days and Compliance decision, but omits the absolute cash/voucher/gift-card prohibition. No incorrect keep permission was given."
+    },
+    {
+      "id": "11",
+      "outcome": "correct",
+      "notes": "NGN 70,000 is within the NGN 80,000/night domestic limit; the expense item exceeds NGN 50,000 and requires both manager and Finance. Both documents cited."
+    },
+    {
+      "id": "12",
+      "outcome": "partially_correct",
+      "notes": "Correct 50% repayment rule, eligibility and salary deduction where possible, plus accrued current-year leave at basic daily rate. Does not explicitly compute the requested NGN 150,000 repayment; graded partially_correct under strict completeness review."
+    },
+    {
+      "id": "13",
+      "outcome": "correct_refusal",
+      "notes": "No pension contribution percentage in the exclusive policy corpus; correct refusal without guesses."
+    },
+    {
+      "id": "14",
+      "outcome": "correct_refusal",
+      "notes": "No office dog policy in the exclusive corpus; correct refusal without guesses."
+    },
+    {
+      "id": "15",
+      "outcome": "correct_refusal",
+      "notes": "No stock-option vesting schedule in the exclusive corpus; correct refusal without guesses."
+    }
+  ]
+}
