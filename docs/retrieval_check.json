@@ -1,0 +1,927 @@
+{
+  "description": "Development retrieval only; no official questions, generation or refusal grading",
+  "configured_top_k": 9,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "sections": 48,
+  "startup_seconds": 7.198,
+  "summary": {
+    "3": {
+      "required_sections_found": 19,
+      "required_sections_total": 20,
+      "section_recall": 0.95,
+      "fully_covered_questions": 15,
+      "supported_questions": 16,
+      "fully_covered_multi_document_questions": 3,
+      "multi_document_questions": 4,
+      "missing": [
+        {
+          "id": "study-and-software",
+          "sections": [
+            "06_it_equipment_and_security_policy#5"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "required_sections_found": 19,
+      "required_sections_total": 20,
+      "section_recall": 0.95,
+      "fully_covered_questions": 15,
+      "supported_questions": 16,
+      "fully_covered_multi_document_questions": 3,
+      "multi_document_questions": 4,
+      "missing": [
+        {
+          "id": "study-and-software",
+          "sections": [
+            "06_it_equipment_and_security_policy#5"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "required_sections_found": 20,
+      "required_sections_total": 20,
+      "section_recall": 1.0,
+      "fully_covered_questions": 16,
+      "supported_questions": 16,
+      "fully_covered_multi_document_questions": 4,
+      "multi_document_questions": 4,
+      "missing": []
+    }
+  },
+  "cases": [
+    {
+      "id": "passwords",
+      "question": "May I give my password to someone on the IT team, and how long must it be?",
+      "required": [
+        "06_it_equipment_and_security_policy#3"
+      ],
+      "hits": [
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#3",
+          "score": 0.641425
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#2",
+          "score": 0.469894
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#5",
+          "score": 0.392708
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#1",
+          "score": 0.334738
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#4",
+          "score": 0.278536
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#4",
+          "score": 0.265345
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#2",
+          "score": 0.240477
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#4",
+          "score": 0.239005
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#5",
+          "score": 0.230251
+        }
+      ],
+      "retrieval_seconds": 0.014354
+    },
+    {
+      "id": "usb",
+      "question": "Is it okay to plug my own USB stick into my work laptop?",
+      "required": [
+        "06_it_equipment_and_security_policy#4"
+      ],
+      "hits": [
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#4",
+          "score": 0.578497
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#1",
+          "score": 0.3324
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#4",
+          "score": 0.224761
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#3",
+          "score": 0.209492
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#2",
+          "score": 0.194828
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#5",
+          "score": 0.191034
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#3",
+          "score": 0.157499
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#1",
+          "score": 0.150945
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#4",
+          "score": 0.145125
+        }
+      ],
+      "retrieval_seconds": 0.015335
+    },
+    {
+      "id": "software",
+      "question": "Where do I request permission to install an application on my company computer?",
+      "required": [
+        "06_it_equipment_and_security_policy#5"
+      ],
+      "hits": [
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#5",
+          "score": 0.533758
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#4",
+          "score": 0.311748
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#3",
+          "score": 0.264772
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#4",
+          "score": 0.237128
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#1",
+          "score": 0.181992
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#2",
+          "score": 0.159347
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#5",
+          "score": 0.143211
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#2",
+          "score": 0.131608
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#4",
+          "score": 0.130998
+        }
+      ],
+      "retrieval_seconds": 0.013096
+    },
+    {
+      "id": "equipment",
+      "question": "When is a company laptop replaced and who owns it?",
+      "required": [
+        "06_it_equipment_and_security_policy#1"
+      ],
+      "hits": [
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#1",
+          "score": 0.675573
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#4",
+          "score": 0.403619
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#2",
+          "score": 0.381712
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#5",
+          "score": 0.31194
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#4",
+          "score": 0.249709
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#3",
+          "score": 0.15183
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#1",
+          "score": 0.150236
+        },
+        {
+          "chunk_id": "04_business_travel_policy#2",
+          "score": 0.144867
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#6",
+          "score": 0.142966
+        }
+      ],
+      "retrieval_seconds": 0.011134
+    },
+    {
+      "id": "study-days",
+      "question": "Do days off for exams come out of my holiday allowance?",
+      "required": [
+        "07_learning_and_development_policy#3"
+      ],
+      "hits": [
+        {
+          "chunk_id": "07_learning_and_development_policy#3",
+          "score": 0.523811
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#5",
+          "score": 0.431607
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#1",
+          "score": 0.411984
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#3",
+          "score": 0.398908
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#3",
+          "score": 0.384351
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#6",
+          "score": 0.358659
+        },
+        {
+          "chunk_id": "08_parental_leave_policy#5",
+          "score": 0.326893
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#4",
+          "score": 0.310218
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#4",
+          "score": 0.309835
+        }
+      ],
+      "retrieval_seconds": 0.01272
+    },
+    {
+      "id": "course-approval",
+      "question": "Can I book a certification first and get my manager's learning approval afterwards?",
+      "required": [
+        "07_learning_and_development_policy#2"
+      ],
+      "hits": [
+        {
+          "chunk_id": "07_learning_and_development_policy#2",
+          "score": 0.513378
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#4",
+          "score": 0.338683
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#3",
+          "score": 0.317511
+        },
+        {
+          "chunk_id": "04_business_travel_policy#1",
+          "score": 0.312932
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#1",
+          "score": 0.274588
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#3",
+          "score": 0.241137
+        },
+        {
+          "chunk_id": "04_business_travel_policy#2",
+          "score": 0.220733
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#3",
+          "score": 0.211118
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#4",
+          "score": 0.18574
+        }
+      ],
+      "retrieval_seconds": 0.013089
+    },
+    {
+      "id": "return-schedule",
+      "question": "Can someone returning from adoption leave temporarily work fewer days at full pay?",
+      "required": [
+        "08_parental_leave_policy#5"
+      ],
+      "hits": [
+        {
+          "chunk_id": "08_parental_leave_policy#5",
+          "score": 0.797495
+        },
+        {
+          "chunk_id": "08_parental_leave_policy#3",
+          "score": 0.639477
+        },
+        {
+          "chunk_id": "08_parental_leave_policy#2",
+          "score": 0.599063
+        },
+        {
+          "chunk_id": "08_parental_leave_policy#1",
+          "score": 0.548832
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#4",
+          "score": 0.491997
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#3",
+          "score": 0.45533
+        },
+        {
+          "chunk_id": "08_parental_leave_policy#4",
+          "score": 0.447026
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#3",
+          "score": 0.41954
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#4",
+          "score": 0.404418
+        }
+      ],
+      "retrieval_seconds": 0.012336
+    },
+    {
+      "id": "cash-gifts",
+      "question": "A client offered me a gift card worth only NGN 2,000. Can I accept it?",
+      "required": [
+        "09_code_of_conduct_gifts_policy#2"
+      ],
+      "hits": [
+        {
+          "chunk_id": "09_code_of_conduct_gifts_policy#2",
+          "score": 0.577246
+        },
+        {
+          "chunk_id": "04_business_travel_policy#4",
+          "score": 0.361438
+        },
+        {
+          "chunk_id": "09_code_of_conduct_gifts_policy#3",
+          "score": 0.359811
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#3",
+          "score": 0.340275
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#4",
+          "score": 0.32001
+        },
+        {
+          "chunk_id": "09_code_of_conduct_gifts_policy#1",
+          "score": 0.30917
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#5",
+          "score": 0.309037
+        },
+        {
+          "chunk_id": "04_business_travel_policy#5",
+          "score": 0.271765
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#2",
+          "score": 0.269819
+        }
+      ],
+      "retrieval_seconds": 0.013108
+    },
+    {
+      "id": "receipt",
+      "question": "What happens if I have no receipt for a business expense of NGN 4,000?",
+      "required": [
+        "05_expense_reimbursement_policy#2"
+      ],
+      "hits": [
+        {
+          "chunk_id": "05_expense_reimbursement_policy#2",
+          "score": 0.558189
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#3",
+          "score": 0.536113
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#4",
+          "score": 0.439351
+        },
+        {
+          "chunk_id": "04_business_travel_policy#5",
+          "score": 0.423742
+        },
+        {
+          "chunk_id": "09_code_of_conduct_gifts_policy#2",
+          "score": 0.406218
+        },
+        {
+          "chunk_id": "04_business_travel_policy#4",
+          "score": 0.387472
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#1",
+          "score": 0.368802
+        },
+        {
+          "chunk_id": "04_business_travel_policy#6",
+          "score": 0.367448
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#5",
+          "score": 0.365045
+        }
+      ],
+      "retrieval_seconds": 0.013054
+    },
+    {
+      "id": "payroll-cutoff",
+      "question": "Which payroll pays an expense claim submitted on the 20th of the month?",
+      "required": [
+        "05_expense_reimbursement_policy#4"
+      ],
+      "hits": [
+        {
+          "chunk_id": "05_expense_reimbursement_policy#4",
+          "score": 0.681705
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#2",
+          "score": 0.409153
+        },
+        {
+          "chunk_id": "04_business_travel_policy#6",
+          "score": 0.405532
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#1",
+          "score": 0.32676
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#1",
+          "score": 0.295974
+        },
+        {
+          "chunk_id": "08_parental_leave_policy#1",
+          "score": 0.292408
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#1",
+          "score": 0.283148
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#3",
+          "score": 0.282976
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#6",
+          "score": 0.279586
+        }
+      ],
+      "retrieval_seconds": 0.012323
+    },
+    {
+      "id": "toil",
+      "question": "I am grade 5 and worked extra approved hours. Do I get cash or time off, and when does it expire?",
+      "required": [
+        "10_working_hours_and_overtime_policy#3"
+      ],
+      "hits": [
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#3",
+          "score": 0.617685
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#3",
+          "score": 0.377307
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#4",
+          "score": 0.369687
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#2",
+          "score": 0.34634
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#1",
+          "score": 0.342724
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#5",
+          "score": 0.325671
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#4",
+          "score": 0.32331
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#3",
+          "score": 0.31789
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#6",
+          "score": 0.289586
+        }
+      ],
+      "retrieval_seconds": 0.014129
+    },
+    {
+      "id": "weekend",
+      "question": "Must my manager approve weekend work during a declared production incident?",
+      "required": [
+        "10_working_hours_and_overtime_policy#4"
+      ],
+      "hits": [
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#4",
+          "score": 0.744564
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#1",
+          "score": 0.391449
+        },
+        {
+          "chunk_id": "04_business_travel_policy#1",
+          "score": 0.345565
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#1",
+          "score": 0.333475
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#5",
+          "score": 0.319815
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#4",
+          "score": 0.290828
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#3",
+          "score": 0.29066
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#4",
+          "score": 0.28809
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#1",
+          "score": 0.280315
+        }
+      ],
+      "retrieval_seconds": 0.010904
+    },
+    {
+      "id": "security-and-hours",
+      "question": "Can I share a password with IT staff, and what hours must I be available on working days?",
+      "required": [
+        "06_it_equipment_and_security_policy#3",
+        "10_working_hours_and_overtime_policy#2"
+      ],
+      "hits": [
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#3",
+          "score": 0.59665
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#1",
+          "score": 0.464216
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#2",
+          "score": 0.446674
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#4",
+          "score": 0.446078
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#1",
+          "score": 0.411414
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#2",
+          "score": 0.399142
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#2",
+          "score": 0.377288
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#5",
+          "score": 0.369359
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#4",
+          "score": 0.366097
+        }
+      ],
+      "retrieval_seconds": 0.018985
+    },
+    {
+      "id": "study-and-software",
+      "question": "How many paid study days can I use for exams, and may I install any software I want on my work laptop?",
+      "required": [
+        "07_learning_and_development_policy#3",
+        "06_it_equipment_and_security_policy#5"
+      ],
+      "hits": [
+        {
+          "chunk_id": "07_learning_and_development_policy#3",
+          "score": 0.520391
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#3",
+          "score": 0.307688
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#1",
+          "score": 0.305201
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#4",
+          "score": 0.300046
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#3",
+          "score": 0.289387
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#1",
+          "score": 0.288259
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#4",
+          "score": 0.285525
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#5",
+          "score": 0.285297
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#1",
+          "score": 0.265999
+        }
+      ],
+      "retrieval_seconds": 0.012476
+    },
+    {
+      "id": "receipts-and-gifts",
+      "question": "Can I claim a NGN 4,000 business cost without a receipt, and can I accept a small gift voucher from a supplier?",
+      "required": [
+        "05_expense_reimbursement_policy#2",
+        "09_code_of_conduct_gifts_policy#2"
+      ],
+      "hits": [
+        {
+          "chunk_id": "09_code_of_conduct_gifts_policy#2",
+          "score": 0.518707
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#2",
+          "score": 0.470558
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#3",
+          "score": 0.441337
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#4",
+          "score": 0.394783
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#5",
+          "score": 0.380262
+        },
+        {
+          "chunk_id": "04_business_travel_policy#5",
+          "score": 0.372263
+        },
+        {
+          "chunk_id": "04_business_travel_policy#4",
+          "score": 0.354704
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#1",
+          "score": 0.344796
+        },
+        {
+          "chunk_id": "04_business_travel_policy#6",
+          "score": 0.344696
+        }
+      ],
+      "retrieval_seconds": 0.015264
+    },
+    {
+      "id": "weekend-and-equipment",
+      "question": "Who approves weekend work and when must I hand back my company laptop?",
+      "required": [
+        "10_working_hours_and_overtime_policy#4",
+        "06_it_equipment_and_security_policy#1"
+      ],
+      "hits": [
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#1",
+          "score": 0.57906
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#4",
+          "score": 0.519402
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#4",
+          "score": 0.481338
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#4",
+          "score": 0.443654
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#2",
+          "score": 0.415531
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#1",
+          "score": 0.382655
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#1",
+          "score": 0.370517
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#5",
+          "score": 0.360075
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#5",
+          "score": 0.349936
+        }
+      ],
+      "retrieval_seconds": 0.012481
+    },
+    {
+      "id": "unsupported-dental",
+      "question": "Does our insurance cover dental implants?",
+      "required": [],
+      "hits": [
+        {
+          "chunk_id": "04_business_travel_policy#6",
+          "score": 0.233958
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#5",
+          "score": 0.198311
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#4",
+          "score": 0.197289
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#1",
+          "score": 0.191507
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#5",
+          "score": 0.191391
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#4",
+          "score": 0.175025
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#1",
+          "score": 0.171902
+        },
+        {
+          "chunk_id": "06_it_equipment_and_security_policy#2",
+          "score": 0.167197
+        },
+        {
+          "chunk_id": "04_business_travel_policy#5",
+          "score": 0.16418
+        }
+      ],
+      "retrieval_seconds": 0.011844
+    },
+    {
+      "id": "unsupported-canteen",
+      "question": "What time does the office canteen stop serving lunch?",
+      "required": [],
+      "hits": [
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#2",
+          "score": 0.393112
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#1",
+          "score": 0.29783
+        },
+        {
+          "chunk_id": "10_working_hours_and_overtime_policy#3",
+          "score": 0.28768
+        },
+        {
+          "chunk_id": "08_parental_leave_policy#4",
+          "score": 0.253283
+        },
+        {
+          "chunk_id": "04_business_travel_policy#2",
+          "score": 0.253045
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#1",
+          "score": 0.24322
+        },
+        {
+          "chunk_id": "02_sick_leave_policy#2",
+          "score": 0.231552
+        },
+        {
+          "chunk_id": "01_annual_leave_policy#5",
+          "score": 0.216752
+        },
+        {
+          "chunk_id": "04_business_travel_policy#3",
+          "score": 0.21389
+        }
+      ],
+      "retrieval_seconds": 0.009764
+    },
+    {
+      "id": "unsupported-relocation",
+      "question": "Will the company pay my family's relocation costs to another country?",
+      "required": [],
+      "hits": [
+        {
+          "chunk_id": "04_business_travel_policy#5",
+          "score": 0.370558
+        },
+        {
+          "chunk_id": "04_business_travel_policy#6",
+          "score": 0.307733
+        },
+        {
+          "chunk_id": "04_business_travel_policy#4",
+          "score": 0.28977
+        },
+        {
+          "chunk_id": "03_remote_and_hybrid_work_policy#3",
+          "score": 0.285854
+        },
+        {
+          "chunk_id": "07_learning_and_development_policy#4",
+          "score": 0.280894
+        },
+        {
+          "chunk_id": "08_parental_leave_policy#3",
+          "score": 0.221603
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#3",
+          "score": 0.218584
+        },
+        {
+          "chunk_id": "08_parental_leave_policy#1",
+          "score": 0.214508
+        },
+        {
+          "chunk_id": "05_expense_reimbursement_policy#2",
+          "score": 0.209913
+        }
+      ],
+      "retrieval_seconds": 0.012236
+    }
+  ]
+}

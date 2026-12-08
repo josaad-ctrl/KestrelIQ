@@ -1,0 +1,21 @@
+[
+  {"id":"passwords","question":"May I give my password to someone on the IT team, and how long must it be?","required":["06_it_equipment_and_security_policy#3"]},
+  {"id":"usb","question":"Is it okay to plug my own USB stick into my work laptop?","required":["06_it_equipment_and_security_policy#4"]},
+  {"id":"software","question":"Where do I request permission to install an application on my company computer?","required":["06_it_equipment_and_security_policy#5"]},
+  {"id":"equipment","question":"When is a company laptop replaced and who owns it?","required":["06_it_equipment_and_security_policy#1"]},
+  {"id":"study-days","question":"Do days off for exams come out of my holiday allowance?","required":["07_learning_and_development_policy#3"]},
+  {"id":"course-approval","question":"Can I book a certification first and get my manager's learning approval afterwards?","required":["07_learning_and_development_policy#2"]},
+  {"id":"return-schedule","question":"Can someone returning from adoption leave temporarily work fewer days at full pay?","required":["08_parental_leave_policy#5"]},
+  {"id":"cash-gifts","question":"A client offered me a gift card worth only NGN 2,000. Can I accept it?","required":["09_code_of_conduct_gifts_policy#2"]},
+  {"id":"receipt","question":"What happens if I have no receipt for a business expense of NGN 4,000?","required":["05_expense_reimbursement_policy#2"]},
+  {"id":"payroll-cutoff","question":"Which payroll pays an expense claim submitted on the 20th of the month?","required":["05_expense_reimbursement_policy#4"]},
+  {"id":"toil","question":"I am grade 5 and worked extra approved hours. Do I get cash or time off, and when does it expire?","required":["10_working_hours_and_overtime_policy#3"]},
+  {"id":"weekend","question":"Must my manager approve weekend work during a declared production incident?","required":["10_working_hours_and_overtime_policy#4"]},
+  {"id":"security-and-hours","question":"Can I share a password with IT staff, and what hours must I be available on working days?","required":["06_it_equipment_and_security_policy#3","10_working_hours_and_overtime_policy#2"]},
+  {"id":"study-and-software","question":"How many paid study days can I use for exams, and may I install any software I want on my work laptop?","required":["07_learning_and_development_policy#3","06_it_equipment_and_security_policy#5"]},
+  {"id":"receipts-and-gifts","question":"Can I claim a NGN 4,000 business cost without a receipt, and can I accept a small gift voucher from a supplier?","required":["05_expense_reimbursement_policy#2","09_code_of_conduct_gifts_policy#2"]},
+  {"id":"weekend-and-equipment","question":"Who approves weekend work and when must I hand back my company laptop?","required":["10_working_hours_and_overtime_policy#4","06_it_equipment_and_security_policy#1"]},
+  {"id":"unsupported-dental","question":"Does our insurance cover dental implants?","required":[]},
+  {"id":"unsupported-canteen","question":"What time does the office canteen stop serving lunch?","required":[]},
+  {"id":"unsupported-relocation","question":"Will the company pay my family's relocation costs to another country?","required":[]}
+]
