@@ -1,4 +1,7 @@
 # KestrelIQ
+
+**Optional assessment write-up:** [Read about failures, improvements and known limitations](docs/SHORT_WRITEUP.md).
+
 Project KestrelIQ is an AI-powered company policy assistant designed for Kestrel Nova Ltd. It uses Retrieval-Augmented Generation (RAG), semantic search and large language models to provide accurate, evidence-grounded answers with verifiable citations, while refusing to answer questions not supported by the company's policy documents.
 
 The complete REST API and official-question evaluation are implemented and
