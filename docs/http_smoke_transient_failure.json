@@ -1,0 +1,141 @@
+{
+  "official_evaluation": false,
+  "semantic_review_required": true,
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok"
+    },
+    "passed": true
+  },
+  "invalid_requests": [
+    {
+      "case": {},
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": null
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": 7
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": " \n"
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": "malformed JSON",
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "supported-echo",
+      "status": 200,
+      "seconds": 7.3451,
+      "body": {
+        "question": "  May I give my password to someone on the IT team, and how long must it be?  ",
+        "answered": true,
+        "answer": "Passwords must never be shared, including with IT staff, and they must be at least 12 characters long.",
+        "citations": [
+          {
+            "doc_id": "06_it_equipment_and_security_policy",
+            "section": "3",
+            "quote": "- Passwords must be at least **12 characters** long."
+          },
+          {
+            "doc_id": "06_it_equipment_and_security_policy",
+            "section": "3",
+            "quote": "- Passwords must never be shared, including with IT staff."
+          }
+        ]
+      },
+      "contract_and_source_checks_passed": true
+    },
+    {
+      "id": "unsupported",
+      "status": 200,
+      "seconds": 1.6065,
+      "body": {
+        "question": "Does our insurance cover dental implants?",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "contract_and_source_checks_passed": true
+    },
+    {
+      "id": "multi-document",
+      "status": 500,
+      "seconds": 1.5541,
+      "body": {
+        "error": "Policy service failed"
+      },
+      "error": "HTTP or response validation check failed",
+      "contract_and_source_checks_passed": false
+    },
+    {
+      "id": "one-character",
+      "status": 200,
+      "seconds": 1.7627,
+      "body": {
+        "question": "?",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "contract_and_source_checks_passed": true
+    },
+    {
+      "id": "thousand-characters",
+      "status": 200,
+      "seconds": 1.9286,
+      "body": {
+        "question": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "contract_and_source_checks_passed": true
+    }
+  ],
+  "all_checks_passed": false
+}

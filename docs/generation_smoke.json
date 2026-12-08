@@ -1,0 +1,61 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "sdk_version": "3.7.0",
+  "startup_seconds": 9.3776,
+  "top_k": 9,
+  "official_evaluation": false,
+  "cases": [
+    {
+      "id": "supported",
+      "question": "May I give my password to someone on the IT team, and how long must it be?",
+      "response": {
+        "answered": true,
+        "answer": "No, passwords must never be shared, including with IT staff. Passwords must be at least 12 characters long.",
+        "evidence_ids": [
+          "06_it_equipment_and_security_policy#3"
+        ]
+      },
+      "selected_sources": [
+        {
+          "evidence_id": "06_it_equipment_and_security_policy#3",
+          "text": "## 3. Passwords and access\n- Passwords must be at least **12 characters** long.\n- Multi-factor authentication (MFA) is required for email and all company systems.\n- Passwords must never be shared, including with IT staff.\n\n"
+        }
+      ],
+      "seconds": 7.5335
+    },
+    {
+      "id": "unsupported",
+      "question": "Does our insurance cover dental implants?",
+      "response": {
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "evidence_ids": []
+      },
+      "selected_sources": [],
+      "seconds": 5.0013
+    },
+    {
+      "id": "multi-document",
+      "question": "How many paid study days can I use for exams, and may I install any software I want on my work laptop?",
+      "response": {
+        "answered": true,
+        "answer": "You receive 3 paid study days per year to attend exams or courses. Regarding software on your work laptop, only software approved by IT may be installed, and requests must be made through the IT service portal.",
+        "evidence_ids": [
+          "07_learning_and_development_policy#3",
+          "06_it_equipment_and_security_policy#5"
+        ]
+      },
+      "selected_sources": [
+        {
+          "evidence_id": "07_learning_and_development_policy#3",
+          "text": "## 3. Study leave\nEmployees receive **3 paid study days per year** to attend exams or courses. Study days are separate from annual leave.\n\n"
+        },
+        {
+          "evidence_id": "06_it_equipment_and_security_policy#5",
+          "text": "## 5. Software\nOnly software approved by IT may be installed. Requests are made through the IT service portal.\n"
+        }
+      ],
+      "seconds": 10.8548
+    }
+  ]
+}

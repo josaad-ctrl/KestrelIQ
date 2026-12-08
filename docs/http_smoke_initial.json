@@ -1,0 +1,136 @@
+{
+  "official_evaluation": false,
+  "semantic_review_required": true,
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok"
+    },
+    "passed": true
+  },
+  "invalid_requests": [
+    {
+      "case": {},
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": null
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": 7
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": " \n"
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": "malformed JSON",
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "supported-echo",
+      "error": "HTTP or response validation check failed",
+      "seconds": 12.8685
+    },
+    {
+      "id": "unsupported",
+      "status": 200,
+      "seconds": 1.4872,
+      "body": {
+        "question": "Does our insurance cover dental implants?",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "contract_and_source_checks_passed": true
+    },
+    {
+      "id": "multi-document",
+      "status": 200,
+      "seconds": 8.7059,
+      "body": {
+        "question": "How many paid study days can I use for exams, and may I install any software I want on my work laptop?",
+        "answered": true,
+        "answer": "You receive 3 paid study days per year to attend exams or courses. Regarding software, only software approved by IT may be installed on your work laptop, and requests must be made through the IT service portal.",
+        "citations": [
+          {
+            "doc_id": "07_learning_and_development_policy",
+            "section": "3",
+            "quote": "Employees receive **3 paid study days per year** to attend exams or courses. Study days are separate from annual leave."
+          },
+          {
+            "doc_id": "06_it_equipment_and_security_policy",
+            "section": "5",
+            "quote": "Only software approved by IT may be installed. Requests are made through the IT service portal."
+          }
+        ]
+      },
+      "contract_and_source_checks_passed": true
+    },
+    {
+      "id": "one-character",
+      "status": 200,
+      "seconds": 2.2383,
+      "body": {
+        "question": "?",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "contract_and_source_checks_passed": true
+    },
+    {
+      "id": "thousand-characters",
+      "status": 200,
+      "seconds": 4.4338,
+      "body": {
+        "question": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "contract_and_source_checks_passed": true
+    }
+  ],
+  "all_checks_passed": false
+}

@@ -1,0 +1,122 @@
+{
+  "official_evaluation": false,
+  "semantic_review_required": true,
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok"
+    },
+    "passed": true
+  },
+  "invalid_requests": [
+    {
+      "case": {},
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": null
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": 7
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": " \n"
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": {
+        "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    },
+    {
+      "case": "malformed JSON",
+      "status": 422,
+      "body": {
+        "error": "Provide question as a nonblank string of 1\u20131000 characters"
+      },
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "supported-echo",
+      "status": 500,
+      "seconds": 2.24,
+      "body": {
+        "error": "Policy service failed"
+      },
+      "error": "HTTP or response validation check failed",
+      "contract_and_source_checks_passed": false
+    },
+    {
+      "id": "unsupported",
+      "status": 500,
+      "seconds": 2.775,
+      "body": {
+        "error": "Policy service failed"
+      },
+      "error": "HTTP or response validation check failed",
+      "contract_and_source_checks_passed": false
+    },
+    {
+      "id": "multi-document",
+      "status": 500,
+      "seconds": 1.3373,
+      "body": {
+        "error": "Policy service failed"
+      },
+      "error": "HTTP or response validation check failed",
+      "contract_and_source_checks_passed": false
+    },
+    {
+      "id": "one-character",
+      "status": 500,
+      "seconds": 1.3575,
+      "body": {
+        "error": "Policy service failed"
+      },
+      "error": "HTTP or response validation check failed",
+      "contract_and_source_checks_passed": false
+    },
+    {
+      "id": "thousand-characters",
+      "status": 500,
+      "seconds": 14.2284,
+      "body": {
+        "error": "Policy service failed"
+      },
+      "error": "HTTP or response validation check failed",
+      "contract_and_source_checks_passed": false
+    }
+  ],
+  "all_checks_passed": false
+}
