@@ -1,0 +1,23 @@
+{
+  "original_pack_sha256": {
+    "CODEX_HANDOFF.md": "30598fffe685ea8ba266c9269c3aa92b1b6be82a28afc4f11ed937d017620eeb",
+    "docs/API_CONTRACT.md": "d1652e6c1e712ed3060a41096fb2cc3a1128b4025caa5e980df7307721c450fa",
+    "docs/API_Contract.docx": "4645f63ba5a4f7b0688dc686e76d960f2f1dd272bde892a1797b088eeff610e7",
+    "docs/CANDIDATE_PACK_README.md": "d933b8eb2ad6b0a9215c009235a2caa133b3fa7146eabfc9d02e2cbe21fb1647",
+    "docs/PROJECT_BRIEF.md": "363e084368947d1b0c5bd20a4dec1c4049d97854c37aafe880e136b6cd8ba808",
+    "evaluation/test_questions.csv": "e7e005620ad70991653f8e89d24316357489b7a7081c3d109db69bbcc3847f8c",
+    "evaluation/test_questions.json": "5a2ab988a618e446cb3386e5defd5c58b0249da512daa0987c497c4f5b8ef51b",
+    "policy/01_annual_leave_policy.md": "b79ea95064772d4c41c95beb817fbc1e4023dee70f46c8107dd4064becdd4ae8",
+    "policy/02_sick_leave_policy.md": "ac893d99158f53c5d6305b3474b07812ae95f25fc49b599b1d88c864e92c3097",
+    "policy/03_remote_and_hybrid_work_policy.md": "d6ef17f5133b230e383c23cae85994e9d649c5fbe71c4a7809f0935838fb872f",
+    "policy/04_business_travel_policy.md": "d90bd98801a02f8044010bd3bafabaf1a68ae74dbac3a0ecf462ba08f408a162",
+    "policy/05_expense_reimbursement_policy.md": "188382f5b248c4ccb0c83099a9082fc1c1a80fa46066fac64302f1f065b48b84",
+    "policy/06_it_equipment_and_security_policy.md": "a04b9d91d4dfd2b4b920f97de5c278f8e1c9ed3f98b9912b09c5b48cefe89516",
+    "policy/07_learning_and_development_policy.md": "969fd101c1ece07d72af04252dbb01c6116eb00c013d1dd9520f383862691886",
+    "policy/08_parental_leave_policy.md": "eab957b417dd07bf04d1199ec02d930a5f96ddbb67df7ae873f34594147b7d48",
+    "policy/09_code_of_conduct_gifts_policy.md": "7d15ff6a73a4499ace78e4e7485a76e21c42297c01c2422b8ce5dd6ebadb9bee",
+    "policy/10_working_hours_and_overtime_policy.md": "30eca7bda30b256e2d1a44eee8f1673719d9a519789a9e78cbaa0cab2c25e9ef"
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+}

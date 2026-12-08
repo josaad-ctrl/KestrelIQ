@@ -1,0 +1,69 @@
+{
+  "python": "3.12.3",
+  "fresh_venv": true,
+  "separate_source_copy": true,
+  "system_site_packages": false,
+  "installed_pins_match": 72,
+  "pip_check": "passed",
+  "tests": {
+    "passed": 151,
+    "seconds": 27.66
+  },
+  "runtime_matches_official_evaluation": true,
+  "installation_source": "Cached wheels in a separate wheelhouse, --no-index; no existing venv packages reused",
+  "model_cache": "Existing Hugging Face cache, offline mode, pinned revision",
+  "torch_version": "2.15.0+cpu",
+  "torch_cuda_build": null,
+  "package_origins": {
+    "torch": "/tmp/kestreliq-release-ckl9qbrh/project/.venv/lib/python3.12/site-packages/torch/__init__.py",
+    "numpy": "/tmp/kestreliq-release-ckl9qbrh/project/.venv/lib/python3.12/site-packages/numpy/__init__.py"
+  },
+  "embedding_shape": [
+    48,
+    384
+  ],
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "retrieval_top9": {
+    "required_sections_found": 20,
+    "required_sections_total": 20,
+    "section_recall": 1.0,
+    "fully_covered_questions": 16,
+    "supported_questions": 16,
+    "fully_covered_multi_document_questions": 4,
+    "multi_document_questions": 4,
+    "missing": []
+  },
+  "fresh_http_check": {
+    "port": 8123,
+    "health": {
+      "status": 200,
+      "body": {
+        "status": "ok"
+      }
+    },
+    "ask": {
+      "status": 200,
+      "seconds": 7.405028,
+      "body": {
+        "question": "  What is the minimum password length, and can I share it with IT staff?  ",
+        "answered": true,
+        "answer": "Passwords must be at least 12 characters long, and passwords must never be shared, including with IT staff.",
+        "citations": [
+          {
+            "doc_id": "06_it_equipment_and_security_policy",
+            "section": "3",
+            "quote": "- Passwords must be at least **12 characters** long."
+          },
+          {
+            "doc_id": "06_it_equipment_and_security_policy",
+            "section": "3",
+            "quote": "- Passwords must never be shared, including with IT staff."
+          }
+        ]
+      }
+    },
+    "passed": true
+  },
+  "results_reexport_identical": true,
+  "passed": true
+}

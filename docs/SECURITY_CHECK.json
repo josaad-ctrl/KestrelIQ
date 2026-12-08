@@ -1,0 +1,12 @@
+{
+  "candidate_files_checked": 76,
+  "git_blobs_checked": 1,
+  "git_commit_objects_checked": 1,
+  "git_tags_checked": 0,
+  "git_commits_checked": 1,
+  "configured_key_present_for_exact_match": true,
+  "env_is_ignored": true,
+  "findings": [],
+  "passed": true,
+  "scope": "Credential-pattern and current-key scan of candidate files, embedded DOCX text, every stored Git blob/commit/tag and Git config; tracked-env check. Not a guarantee against every possible secret format."
+}
